@@ -1,0 +1,200 @@
+<!DOCTYPE html>
+<html lang="id">
+
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Andika Nur Ikhsan | Esports Player</title>
+
+<link rel="stylesheet" href="css/style.css">
+
+<link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@600&family=Poppins:wght@300;400&display=swap" rel="stylesheet">
+
+</head>
+
+<body>
+
+<nav>
+
+<a href="#home">Home</a>
+<a href="#prestasi">Prestasi</a>
+<a href="#stats">Statistik</a>
+<a href="#keluarga">Keluarga</a>
+<a href="#penutup">Perjalanan</a>
+
+</nav>
+
+<section id="home" class="container">
+
+<img src="img/player.jpg" class="player-img">
+
+<h1 class="name">Andika Nur Ikhsan</h1>
+
+<p class="role">PRO PLAYER • JUNGLER</p>
+
+<div class="rank">
+
+<img src="img/mythic.png">
+
+<p>Rank : Mythical Immortal</p>
+
+</div>
+
+<div class="card">
+
+<h2>Hero Favorit</h2>
+
+<div class="hero-list">
+
+<img src="img/hayabusa.png" onclick="showHero('Hayabusa','120 Match','78% WR')">
+
+<img src="img/fanny.png" onclick="showHero('Fanny','95 Match','82% WR')">
+
+<img src="img/yss.png" onclick="showHero('Yi Sun Shin','70 Match','75% WR')">
+
+<img src="img/lancelot.png" onclick="showHero('Lancelot','110 Match','80% WR')">
+
+</div>
+
+</div>
+
+</section>
+
+<section id="prestasi" class="container">
+
+<h1>Prestasi Player</h1>
+
+<div class="card">
+
+🏆 Juara 1 Turnamen MLBB Lokal 2024  
+<br>
+🥈 Juara 2 Komunitas Esports Jakarta  
+<br>
+🔥 Top Global Hayabusa  
+<br>
+🎮 1000+ Ranked Match
+
+</div>
+
+</section>
+
+<section id="stats" class="container">
+
+<h1>Statistik Player</h1>
+
+<div class="card stats">
+
+<div class="stat-box">
+<h2>4.5</h2>
+<p>KDA</p>
+</div>
+
+<div class="stat-box">
+<h2>65%</h2>
+<p>Winrate</p>
+</div>
+
+<div class="stat-box">
+<h2>1200</h2>
+<p>Total Match</p>
+</div>
+
+</div>
+
+<div class="card">
+
+<h2>Match History</h2>
+
+<div class="match">Hayabusa • Victory • 12/2/6</div>
+<div class="match">Fanny • Victory • 15/4/8</div>
+<div class="match">Lancelot • Defeat • 8/5/3</div>
+<div class="match">Yi Sun Shin • Victory • 10/1/7</div>
+
+</div>
+
+</section>
+
+<section id="keluarga" class="container">
+
+<h1>Keluarga</h1>
+
+<div class="card">
+
+<img src="img/azzahra.jpg" class="wife-img">
+
+<h3>Azzahra</h3>
+
+<p>
+Azzahra adalah sosok yang selalu mendukung perjalanan hidup dan karir esports Andika.
+</p>
+
+</div>
+
+</section>
+
+<section class="container">
+
+<h1>Social Media</h1>
+
+<div class="card social">
+
+<a class="btn wa" href="https://wa.me/6283157181051">
+<img src="img/wa.png"> WhatsApp
+</a>
+
+<a class="btn tiktok" href="https://www.tiktok.com/@andika_nur_ikhsan">
+<img src="img/tiktok.png"> TikTok
+</a>
+
+<a class="btn ig" href="https://instagram.com/dikaa_ikhsaan">
+<img src="img/instagram.png"> Instagram
+</a>
+
+</div>
+
+</section>
+
+<section id="penutup" class="container">
+
+<h1>Perjalanan & Penutup</h1>
+
+<div class="card">
+
+Perjalanan Andika Nur Ikhsan di dunia esports dimulai dari mimpi sederhana dan semangat untuk terus berkembang. Dengan kerja keras, latihan tanpa henti, serta tekad yang kuat, ia terus melangkah maju untuk mencapai impiannya menjadi pemain esports profesional.
+
+Setiap kemenangan adalah motivasi, dan setiap kekalahan adalah pelajaran berharga untuk menjadi lebih baik. Dukungan dari keluarga serta orang-orang terdekat menjadi kekuatan terbesar bagi Andika untuk terus berjuang.
+
+Bagi Andika, esports bukan hanya sekadar permainan, tetapi juga sebuah perjalanan hidup untuk membuktikan bahwa mimpi besar bisa dicapai dengan kerja keras, konsistensi, dan keberanian untuk tidak menyerah.
+
+Dream • Train • Conquer
+
+</div>
+
+</section>
+
+<footer>
+
+© 2026 Andika Nur Ikhsan
+
+</footer>
+
+<div id="heroPopup" class="hero-popup">
+
+<h2 id="heroName"></h2>
+<p id="heroMatch"></p>
+<p id="heroWR"></p>
+
+<button onclick="closeHero()">Tutup</button>
+
+</div>
+
+<audio id="music" loop>
+<source src="music/dj.mp3">
+</audio>
+
+<script src="js/script.js"></script>
+
+</body>
+</html>
